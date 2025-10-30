@@ -83,7 +83,7 @@
 
         .filters {
             background: #FEFEFE;
-            padding: 2rem;
+            padding: -2rem;
             border-radius: 15px;
             margin-bottom: 2rem;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
@@ -343,4 +343,5 @@
             .colleges-grid {
                 grid-template-columns: 1fr;
             }
+
         }
